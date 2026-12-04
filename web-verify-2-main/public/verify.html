@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#050a13">
+<title>PRIME GHOST Verification</title>
+<link rel="stylesheet" href="/fp.css">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<main class="card">
+  <div class="brand">PRIME <span>GHOST</span></div>
+  <div class="badge" id="testBadge" hidden>TEST MODE</div>
+  <div class="icon" id="icon" aria-hidden="true">🛡️</div>
+  <h1 id="title">PRIME GHOST VERIFICATION</h1>
+  <p class="sub">FREE PREMIUM ACCESS</p>
+  <ol class="steps" id="steps" hidden><li id="s1">Human check</li><li id="s2">Continue</li><li id="s3">Telegram</li></ol>
+  <p class="msg" id="msg" role="status" aria-live="polite">Checking your session…</p>
+  <div class="spinner" id="spinner"></div>
+
+  <form id="captcha" hidden autocomplete="off">
+    <img id="captchaImg" alt="Verification code image" width="260" height="90">
+    <input id="answer" maxlength="8" placeholder="Type the 5 characters" aria-label="Characters shown in the image"
+           autocapitalize="characters" spellcheck="false">
+    <button class="btn" id="verifyBtn" type="submit">VERIFY NOW</button>
+    <button class="link" id="newCode" type="button">Show a different code</button>
+  </form>
+
+  <button class="btn" id="startBtn" type="button" hidden>VERIFY NOW</button>
+  <button class="btn" id="continueBtn" type="button" hidden>TAP HERE TO CONTINUE</button>
+  <a class="btn" id="telegramBtn" rel="noreferrer" hidden>OPEN TELEGRAM TO ACTIVATE</a>
+  <button class="btn ghost" id="retryBtn" type="button" hidden>TRY AGAIN</button>
+
+  <p class="timer" id="timer" hidden>Session valid for <b id="clock">10:00</b></p>
+</main>
+<noscript><p class="noscript">JavaScript is required for verification.</p></noscript>
+<script src="/fp.js" defer></script>
+</body>
+</html>
